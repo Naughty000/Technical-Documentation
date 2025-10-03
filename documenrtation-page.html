@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Documentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>jQuery Documentation</header>
+        <a class="nav-link" href="#jQuery_Introduction">jQuery_Introduction</a>
+        <a class="nav-link" href="#jQuery_Selectors">jQuery_Selectors</a>
+        <a class="nav-link" href="#jQuery_Events">jQuery_Events</a>
+        <a class="nav-link" href="#jQuery_Effects">jQuery_Effects</a>
+        <a class="nav-link" href="#jQuery_AJAX">jQuery_AJAX</a>
+    <a class="nav-link" href="#jQuery_Examples">jQuery_Examples</a>
+    <a class="nav-link" href="#jQuery_References">jQuery_References</a>
+    
+    </nav>
+
+
+    <main id="main-doc">
+        <section class="main-section" id="jQuery_Introduction">
+            <header>jQuery_Introduction</header>
+            <p>jQuery is a JavaScript library that simplifies HTML document manipulation.</p>
+            <p>It is a well known language!</p>
+            <p>It helps a lot isn web development </p>
+            <code>$(document).ready(function() {
+    // Code runs when DOM is ready
+});</code>
+            <p>Key features:</p>
+            <ul>
+                <li>DOM manipulation</li>
+                <li>Event handling</li>
+                <li>AJAX</li>
+                <li>Animations</li>
+                <li>Cross-browser</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="jQuery_Selectors">
+            <header>jQuery_Selectors</header>
+            <p>Select elements using CSS-style syntax:</p>
+            <code>$("p") // All paragraphs
+$("#id") // Single element by ID
+$(".class") // Elements by class</code>
+            <ul>
+                <li>Element selectors</li>
+                <li>ID selectors</li>
+                <li>Class selectors</li>
+                <li>Attribute selectors</li>
+                <li>Form selectors</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="jQuery_Events">
+            <header>jQuery_Events</header>
+            <p>Handle user interactions:</p>
+            <code>$("button").click(function() {
+    alert("Clicked!");
+});</code>
+            <ul>
+                <li>.click()</li>
+                <li>.hover()</li>
+                <li>.submit()</li>
+                <li>.keypress()</li>
+                <li>.ready()</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="jQuery_Effects">
+            <header>jQuery_Effects</header>
+            <p>Create animations and transitions:</p>
+            <code>$("#box").fadeIn();
+$("#panel").slideUp();</code>
+            <ul>
+                <li>.show()/.hide()</li>
+                <li>.fadeIn()/.fadeOut()</li>
+                <li>.slideUp()/.slideDown()</li>
+                <li>.animate()</li>
+                <li>.toggle()</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="jQuery_AJAX">
+            <header>jQuery_AJAX</header>
+            <p>Load data asynchronously:</p>
+            <code>$.get("data.json", function(data) {
+    console.log(data);
+});</code>
+            <ul>
+                <li>$.ajax()</li>
+                <li>$.get()</li>
+                <li>$.post()</li>
+                <li>$.getJSON()</li>
+                <li>.load()</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="jQuery_Examples">
+            <header>jQuery_Examples</header>
+            <p>Practical examples:</p>
+            <code>$("button").click(function() {<br>
+                &nbsp;&nbsp;$(this).hide();<br>
+            });</code>
+        </section>
+        
+        <section class="main-section" id="jQuery_References">
+            <header>jQuery_References</header>
+            <p>Official resources:</p>
+            <ul>
+                <li>jQuery API Documentation</li>
+                <li>jQuery Learning Center</li>
+                <li>jQuery GitHub Repository</li>
+                <li>jQuery Plugins Registry</li>
+                <li>jQuery Foundation</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
+
+
+
